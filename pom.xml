@@ -167,7 +167,7 @@
                 <plugin>
                     <groupId>io.github.git-commit-id</groupId>
                     <artifactId>git-commit-id-maven-plugin</artifactId>
-                    <version>10.0.1</version><!-- https://mvnrepository.com/artifact/io.github.git-commit-id/git-commit-id-maven-plugin -->
+                    <version>10.0.2</version><!-- https://mvnrepository.com/artifact/io.github.git-commit-id/git-commit-id-maven-plugin -->
                 </plugin>
                 <!-- Reproducible builds check: mvn initialize artifact:check-buildplan (initialize: for git.commit.time); after an install: mvn clean verify artifact:compare -->
                 <plugin>
